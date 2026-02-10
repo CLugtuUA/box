@@ -1,16 +1,16 @@
-// src/App.jsx
+import './App.css';
 import Header from './Header';
 import Box from './Box';
 
 function App() {
-  // Data to be injected via Props
-  const studentSurname = "Velasco"; 
-  const currentSubject = "CS-101";
+  // Required data for the assignment
+  const studentName = "Charlene Lugtu";
+  const courseCode = "CPEITEL3";
 
   return (
     <div className="App">
-      <Header surname={studentSurname} />
-      <Box subjectCode={currentSubject} />
+      <Header surname={studentName} />
+      <Box subjectCode={courseCode} />
     </div>
   );
 }
